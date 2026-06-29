@@ -1,0 +1,8 @@
+{
+  "name": "oanda-telegram-copier",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": { "start": "node copier.mjs" },
+  "engines": { "node": ">=18" }
+}
